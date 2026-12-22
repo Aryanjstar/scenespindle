@@ -56,6 +56,21 @@ Use one only when the facts support it. Numbers come from a source or the creato
 
 If the real object can act the idea out, show that instead of a card or chart.
 
+## Long explainers, 5 to 10 minutes
+
+- Pick **one picture rule** for the whole film before drawing. Example: heat is always orange beads, and they only run from hot to cold by themselves. The viewer learns it once and can then read every scene.
+- Give each part its own small world and cut between them. Keep one list of shots with camera positions, all driven by the voice timing.
+- Read comments on the biggest videos about the topic. The word people say they got lost at is the word to explain with something they have touched.
+- Fix labels to points in 3D so they follow the object. Leave empty space on one side for big words.
+- A sliced object needs flat cut faces, or it reads as a hollow shell. Glass around a liquid must be almost clear.
+- Check facts in the picture, not only in the script. A part in the wrong place teaches something false.
+
+## Sound you cannot hear
+
+- If a real thing moves, use that thing's real sound, with its loudest moment on the contact. Running things (motor, fan, boiling) are quiet loops under the voice. Most camera cuts stay silent.
+- [Earshot](https://github.com/Leonxlnx/earshot) (MIT) makes everyday sounds from plain words and says when it has only a stand-in. [sfxwright](https://github.com/m4bwav/sfxwright) (MIT) finds clipping, clicks and cut ends, and measures timing against the picture.
+- [Openverse](https://api.openverse.org) finds real recordings. Filter to Freesound and CC0, then confirm the licence on the sound's own page and write it down.
+
 ## Traps
 
 - `Math.random()` in a scene makes things jump between frames. Use a seeded random.
