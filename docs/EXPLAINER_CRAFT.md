@@ -17,6 +17,20 @@ Checked 2026-12-22. General method gathered from public creators and open-source
 11. Transcribe the finished file and compare it with the script.
 12. Re-render only the scenes that changed.
 
+## Direction sheet
+
+Decide four tracks, second by second, before writing scene code. Films look cheap when everything moves at one speed, is lit the same and makes no sound.
+
+- **Movement.** Ease in and out; steady speed only for real machines. Pull back 10 to 15% of the distance before a big move. When the body stops, loose parts keep going. Stagger related parts by 0.05 to 0.15 s. Give a lid or door about a second.
+- **Light.** One bright spot per shot, on the subject, with its surroundings at least twice as dark. When the story moves to a new thing, move the light there first.
+- **Camera.** A start size, an end size and one reason to move. Make the widest shot at least 1.4 times the tightest. Arrive just after the action, without shake.
+- **Sound.** A sound that fits the material for each visible move, hits on the contact frame, and a beat of silence before the biggest moment. About 3 to 10 sounds in 8 seconds, fewer under narration.
+- **Subject.** Build the hero object from many small real parts and two or three materials, and set it on a surface with soft props behind.
+
+Then review 16 stills. With the words covered, can a stranger say what happened? Is anything floating, cropped or cut through? Does anything stay unchanged for more than 1.6 s? Fix the three cheapest-looking things and look again.
+
+Give feedback one track at a time (timing, light, camera, sound). The light rule is a default: a flat, bright style can separate the subject by colour and contrast instead.
+
 ## Openings
 
 | Opening | First 3 seconds |
@@ -50,4 +64,4 @@ If the real object can act the idea out, show that instead of a card or chart.
 
 ## Sources
 
-[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera. Ideas only, no code or assets were copied.
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied.
