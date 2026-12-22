@@ -65,6 +65,26 @@ If the real object can act the idea out, show that instead of a card or chart.
 - A sliced object needs flat cut faces, or it reads as a hollow shell. Glass around a liquid must be almost clear.
 - Check facts in the picture, not only in the script. A part in the wrong place teaches something false.
 
+## Films as a function of time
+
+- Keep every time and path in one file. Picture, camera and sound read it, and each frame depends only on its time, so any frame can be drawn alone and in any order.
+- Build with grey stand-ins, then a sheet of stills, then a small rough film, then full size. At each sheet name the three weakest things and fix them. Three rounds at least.
+- Stills hide jumps. Look at every frame around the fastest move and every third frame elsewhere, then check the finished file, not only the frames.
+- In Three.js a field of view near 27 degrees looks like a 50 mm lens and near 16 like an 85 mm. The wide default looks like a game.
+- Interface motion: press 90 to 140 ms, panel move 260 to 440 ms, scene change 480 to 750 ms, neighbours 45 to 85 ms apart. Hold a short phrase at least 1.2 s.
+
+## Film shapes that carry themselves
+
+| Shape | What holds the viewer |
+|---|---|
+| Endless zoom | one camera move with no cut, a scale bar that keeps changing |
+| Size comparison | known object first, each next one bigger, the last one hidden |
+| Through the eyes of | the camera is the hero and returns to where it began |
+| One handheld shot | ordinary place, one impossible thing, the camera reacts late |
+| Cutaway | the outside everybody knows, then the inside nobody has seen |
+
+To design a drawn look, name the real material, the mistakes a hand leaves in it, the single mark that repeats thousands of times, and how that material moves by itself.
+
 ## Line-art and stick-figure explainers
 
 Use a drawn person when the subject has no machine to open: a habit, a feeling, daily life in another age.
@@ -114,4 +134,4 @@ Keep files out of a public repository unless their licence allows redistribution
 
 ## Sources
 
-[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied.
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23.
