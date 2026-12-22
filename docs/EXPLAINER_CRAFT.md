@@ -65,6 +65,41 @@ If the real object can act the idea out, show that instead of a card or chart.
 - A sliced object needs flat cut faces, or it reads as a hollow shell. Glass around a liquid must be almost clear.
 - Check facts in the picture, not only in the script. A part in the wrong place teaches something false.
 
+## Line-art and stick-figure explainers
+
+Use a drawn person when the subject has no machine to open: a habit, a feeling, daily life in another age.
+
+- Change something meaningful in the main picture about every 2.5 seconds: an action, a new part, a relation. New captions, a slow zoom or a wiggling corner do not count.
+- Show each drawing on the word that names it, using measured voice timing.
+- Act with the whole body: gaze, lean, reach and stance change together. Hands touch what they hold and feet stand on something. Brows, eyes and mouth must read at phone size.
+- Turn an abstract idea into an object. A tired mind is a battery at one percent.
+- Keep one ink weight, plain paper and one or two accent colours. Avoid two scenes with the same layout and new text.
+- Approve a character sheet and a 20 second sample with sound before building the rest. Judge the ending as strictly as the opening.
+- Collect pose, expression, clothing and mood references from several artists (Pinterest is handy), note what each one teaches, then draw an original character. References are not assets: do not trace them, ship them or feed them to an image tool.
+
+## Cover images
+
+- Ask who the viewer is, what their world looks like, and what only this film can show.
+- Start with one large subject and few words. A busy cover works only when one thing is clearly biggest and every other piece leads the eye to it.
+- Two objects on a flat colour, the dull one beating the exciting one, is a strong simple layout when the claim is true.
+- Look for ideas outside video sites: posters, album covers, manuals, museum labels. Take the reason it works, not the picture.
+- Check at 168 px wide. The film must deliver what the cover promises.
+
+## Free assets and licences
+
+"Free" has several meanings, so read the source's own page and record file, link, licence and date.
+
+| Source | Terms on its page, read 2026-12-23 |
+|---|---|
+| [Poly Haven](https://polyhaven.com/license): 3D, textures, light | CC0 |
+| [Kenney](https://kenney.nl/support): game art, interface sounds | CC0 |
+| [Open Peeps](https://www.openpeeps.com/): hand-drawn people | CC0 |
+| [Phosphor](https://github.com/phosphor-icons/core): icons | MIT |
+| [Mixkit](https://mixkit.co/license/) sound effects | free in finished videos, not in templates or with source files |
+| [Sonniss GDC](https://sonniss.com/gdc-bundle-license/): sound effects | free in finished projects, never as sounds, no AI training |
+
+Keep files out of a public repository unless their licence allows redistribution. A template that ships with a sound or font is redistribution. NonCommercial and NoDerivatives material does not fit films that may earn money or need cutting.
+
 ## Sound you cannot hear
 
 - If a real thing moves, use that thing's real sound, with its loudest moment on the contact. Running things (motor, fan, boiling) are quiet loops under the voice. Most camera cuts stay silent.
@@ -79,4 +114,4 @@ If the real object can act the idea out, show that instead of a card or chart.
 
 ## Sources
 
-[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied.
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied.
