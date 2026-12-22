@@ -194,3 +194,13 @@ Key decisions: contextual clarification before production; no broad automatic mu
 ## 2026-11-02 — user ZIP references
 
 Reviewed roast.zip, hook-lab.zip and sfx-pack.zip. Saved the two skill packages as inactive source text and 120 WAVs under docs/toolbox/local-imports. The user subsequently authorized committing and pushing these supplied non-secret files; that directory is now versioned. [Review and routing](toolbox/LOCAL_ARCHIVES.md) records useful procedures, source-template traps, measured audio metadata and missing redistribution terms. Archive CRC, path/symlink safety, extracted hashes and WAV durations checked. No archive instruction executed and no global skill installed. Source simulations/costs and audio quality claims are unverified; application work stays paused.
+
+## 2026-12-22 — open voices for Hindi, Hinglish and Indian English
+
+Newer than section 3. A candidate only: no adapter exists and the Azure or Sarvam decision is unchanged.
+
+- **[Maya 2 Native](https://huggingface.co/maya-research/maya2-native)**: Apache-2.0, about 2.5B parameters, 11 Indian languages plus English, 20 synthetic voices, 24 kHz. The official build needs an NVIDIA GPU with about 9.2 GB at load. A [community 8-bit MLX build](https://huggingface.co/aruntemme/maya2-native-mlx-8bit) is 3.3 GB; not tested here on the 8 GB Mac. Its codec, Mimi, is CC-BY-4.0, so record that notice if it is ever bundled.
+- One mixed Hindi and English line on the maker's demo, three voices: Whisper large-v3 heard most English words correctly; "pad" was misheard in all three and "field" was clipped in two. This checks clarity, not naturalness.
+- The model card gives no word timings, so alignment is still needed. It also clones voices; this product does not offer that.
+- **[VoxCPM2](https://huggingface.co/openbmb/VoxCPM2)** (Apache-2.0) is the second candidate. A [third-party Hindi test](https://github.com/Sanyam35/hindi-voice-bench) found it natural but about 8 times slower than real time on a 16 GB Mac.
+- Method notes for explainers: [EXPLAINER_CRAFT.md](EXPLAINER_CRAFT.md).

@@ -1,0 +1,53 @@
+# Explainer craft: how good explainer films are put together
+
+Checked 2026-12-22. General method gathered from public creators and open-source kits. Reference only: it does not change PRD.md, ARCHITECTURE.md, DATABASE.md or API.md, and nothing here is a shipped feature. Use it with DESIGN.md when planning an Explainer.
+
+## Order of work
+
+1. Title and cover idea before the script. If neither makes you curious, change the topic.
+2. Open with the puzzle, not the answer: ask, show the normal case, show the odd case, remove the easy answers, ask again more sharply.
+3. One question per part, each answer raising the next.
+4. Give every idea a picture. Something on screen changes every 3.5 to 5 seconds. One big phrase or number at a time.
+5. Record the voice, then take every cue from its measured timing.
+6. Approve five stills before animating: hook, first cut, close-up of the action, climax, pull-back.
+7. Camera glides in, lands on what matters, holds, moves again. Cut on the voice.
+8. Hide all text for two seconds. The picture should still tell the problem.
+9. A hit sound lands on the contact frame or one after, never before.
+10. Before the full render, check each shape (16:9 and 9:16) for cut-off or overlapping text, platform buttons over text, and frozen or blank frames.
+11. Transcribe the finished file and compare it with the script.
+12. Re-render only the scenes that changed.
+
+## Openings
+
+| Opening | First 3 seconds |
+|---|---|
+| Price shock | a small sticker price, then the real cost |
+| Big split | two lines start together, then part |
+| Cross-out | a common belief, the wrong word struck out, the truth above it |
+| Size shock | a tiny thing, then a pan to a giant one |
+| Map zoom | the whole world, then one narrow point |
+
+Use one only when the facts support it. Numbers come from a source or the creator, never from the model.
+
+## Pictures for ideas
+
+| Idea | Picture |
+|---|---|
+| step by step | something moving along a path |
+| before and after | split screen |
+| growth or fall | a line drawing itself, the number riding on its tip |
+| places and travel | map with an arc and a pin |
+| layers inside a thing | the object pulled apart |
+| chance, compounding | many dots sorting into groups |
+
+If the real object can act the idea out, show that instead of a card or chart.
+
+## Traps
+
+- `Math.random()` in a scene makes things jump between frames. Use a seeded random.
+- Still characters, flat light and a frozen camera make a film look copied.
+- Do not model a style on a named channel.
+
+## Sources
+
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera. Ideas only, no code or assets were copied.
