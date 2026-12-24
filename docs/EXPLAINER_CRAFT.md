@@ -98,6 +98,26 @@ If the real object can act the idea out, show that instead of a card or chart.
 
 To design a drawn look, name the real material, the mistakes a hand leaves in it, the single mark that repeats thousands of times, and how that material moves by itself.
 
+## Paper collage and map openers
+
+Checked 2026-12-24 by running two user-supplied kits. Method only: no kit code, pictures or text belongs in this repository.
+
+**Paper collage in 3D**
+- Pick the one object the story is about. Let its missing shape be the thing every scene returns to, and make the last shot the first shot with one change.
+- Everything is newsprint plus one accent colour. Only the hero keeps full colour, so the eye finds it even in a one-second shot.
+- Give each piece thickness, a slight curl and a soft shadow, and keep three depth layers in every shot. Flat pictures sliding about look like slides.
+- Step the paper at about 15 poses a second and keep the camera smooth. That contrast is what reads as handmade.
+- Average many slightly shifted renders per frame (lens, light, time) to get lens blur, soft shadows and motion blur together.
+- Change place through a hole, a door or paper crossing the lens, not with a cut or fade. Allow at least 0.75 s for a move between pictures.
+- Test the single hardest shot first. Check every word at its last moment on screen, not when it lands.
+- In 9:16 stack words above and below the hero. A 16:9 layout loses them at the sides.
+
+**Map openers**
+- Send an object across the map and let the camera travel with it. Fill the destination with its meaning from one point outward, inside the real outline.
+- Turn the finished scene into a print on a desk, pull back, and lead a dotted line to the next idea. Each picture becomes part of the following one.
+- One grain and one vignette over satellite, photo and drawing makes them look like one material.
+- Free map files can draw disputed borders differently from a country's official map. Check before showing them.
+
 ## Line-art and stick-figure explainers
 
 Use a drawn person when the subject has no machine to open: a habit, a feeling, daily life in another age.
@@ -149,4 +169,4 @@ Keep files out of a public repository unless their licence allows redistribution
 
 Story check, read 2026-12-24 and rewritten: [Frxstify](https://x.com/Frxstify/status/2135472947095876025) on ideas over polish (its channel comparison mixes videos of different ages, so treat it as opinion), [tuanle](https://x.com/tuanle/status/2135437599699546233) on story books, [Jami Safari](https://entry.fyi/jamisafari/writing/how-i-edit-my-videos-with-claude-every-prompt) on approving a storyboard before rendering.
 
-[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23.
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23. Paper collage and map notes come from kits by @Aygramm_ and Proxima, read and run 2026-12-24 and rewritten.
