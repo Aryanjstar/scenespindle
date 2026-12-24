@@ -31,6 +31,19 @@ Then review 16 stills. With the words covered, can a stranger say what happened?
 
 Give feedback one track at a time (timing, light, camera, sound). The light rule is a default: a flat, bright style can separate the subject by colour and contrast instead.
 
+## Story check before the storyboard
+
+Good pictures do not rescue a film nobody has a reason to finish. Write four lines first:
+
+- **Question:** what the title asks.
+- **Risk:** what fails, costs or hurts if the answer goes the other way. It can be a wrong guess the viewer shares. Never invent a danger.
+- **Ending:** the exact moment the question is answered. Write it first, then open on its opposite.
+- **Why care:** whose day it touches.
+
+A line that stays empty is a problem with the idea, not the edit. Then write one line per scene and join them with "so" or "but". Where only "and then" fits, cut or move the scene. Delete the first line of the draft: if nothing is lost, it was warm-up. Chance may start the trouble, but should not solve it. Leave the last easy step to the viewer, then confirm it.
+
+Show one still per scene beside its spoken line and take notes scene by scene. Change only the scenes that got a note, and render after approval.
+
 ## Openings
 
 | Opening | First 3 seconds |
@@ -133,5 +146,7 @@ Keep files out of a public repository unless their licence allows redistribution
 - Do not model a style on a named channel.
 
 ## Sources
+
+Story check, read 2026-12-24 and rewritten: [Frxstify](https://x.com/Frxstify/status/2135472947095876025) on ideas over polish (its channel comparison mixes videos of different ages, so treat it as opinion), [tuanle](https://x.com/tuanle/status/2135437599699546233) on story books, [Jami Safari](https://entry.fyi/jamisafari/writing/how-i-edit-my-videos-with-claude-every-prompt) on approving a storyboard before rendering.
 
 [explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23.

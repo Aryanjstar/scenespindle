@@ -11,6 +11,8 @@ Preserve the original request, exact script, approved cast and stated constraint
 
 When materially different creative directions remain, offer 2–3 options with a recommendation and one concise tradeoff each. Batch at most three questions; accept free text. A narrowly scoped edit should not reopen the whole creative brief. Missing required facts/assets remain blockers, not invented content.
 
+For a story or explainer, fill the four lines in the [story check](../../docs/EXPLAINER_CRAFT.md#story-check-before-the-storyboard) (question, risk, ending, why care) and mark any that the supplied material leaves empty.
+
 Return a concise creative brief, assumptions/sources, unresolved decisions, workflow and task-specific prompts. Match actual renderer/provider capabilities. Let the user review the direction before expensive execution under the existing project gates. Improving a prompt does not authorize rendering, publishing, installation or expanding budgets.
 
 Only consult [the toolbox index](../../docs/toolbox/README.md) when a specific supporting technique is needed. Do not load all upstream skills or copy their global instructions. Do not promise a perfect prompt or expose private reasoning.
