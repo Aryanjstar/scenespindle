@@ -159,6 +159,21 @@ Keep files out of a public repository unless their licence allows redistribution
 - [Earshot](https://github.com/Leonxlnx/earshot) (MIT) makes everyday sounds from plain words and says when it has only a stand-in. [sfxwright](https://github.com/m4bwav/sfxwright) (MIT) finds clipping, clicks and cut ends, and measures timing against the picture.
 - [Openverse](https://api.openverse.org) finds real recordings. Filter to Freesound and CC0, then confirm the licence on the sound's own page and write it down.
 
+## Opening up something huge
+
+Read and run 2026-12-25, rewritten. For a ship, tower or station shown from the inside.
+
+- Show the whole thing first, already moving. Slide the wall apart slowly, then hold, so floors can be counted.
+- Keep one set of floor heights for every shot, and finish the cut edge with a dark rim and a light strip per floor.
+- A few polished rooms beat many empty ones. Go from the pretty rooms down to the machinery, with different light and materials.
+- Travel through the opening in one move. Close up and end near the first picture.
+
+## Checks that can be wrong
+
+- Break a clip on purpose (dark start, freeze, late sound, bad loop) and confirm each check notices.
+- For a loop, compare the last-to-first change with the frames near the two ends. The average of a whole film hides a jump when the middle moves fast.
+- One idea should carry the film: an object that can become each scene, not a new trick every time.
+
 ## Traps
 
 - `Math.random()` in a scene makes things jump between frames. Use a seeded random.
@@ -169,4 +184,4 @@ Keep files out of a public repository unless their licence allows redistribution
 
 Story check, read 2026-12-24 and rewritten: [Frxstify](https://x.com/Frxstify/status/2135472947095876025) on ideas over polish (its channel comparison mixes videos of different ages, so treat it as opinion), [tuanle](https://x.com/tuanle/status/2135437599699546233) on story books, [Jami Safari](https://entry.fyi/jamisafari/writing/how-i-edit-my-videos-with-claude-every-prompt) on approving a storyboard before rendering.
 
-[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23. Paper collage and map notes come from kits by @Aygramm_ and Proxima, read and run 2026-12-24 and rewritten.
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT) and [its launch article](https://x.com/AveryRunsAI/article/2129862667384897708), which is also promotion; [recut](https://github.com/Romeoonchain/recut); [m4lkxx](https://x.com/m4lkxx/article/2135324556688511312) on sound and first frames; [AiwithVinay](https://x.com/AiwithVinay/status/2134907765672104018) on key frames; [Mr Quad](https://www.youtube.com/watch?v=3vUAv0Hx8js) on camera; [stickman-video-director](https://github.com/doorlessai/stickman-video-director) (MIT) on line-art acting; [stevenbaterina](https://x.com/stevenbaterina/status/2135064701008589308), a thumbnail agency, on covers. The direction sheet follows a user-supplied "director" skill archive with no licence file. Ideas only, no code or assets were copied. Film-as-time rules draw on [snow-globe](https://github.com/anstapnever/snow-globe) (MIT) and [code-animation-skill](https://github.com/krisuuu2/code-animation-skill) (MIT), read 2026-12-23. Cutaway notes come from an MIT kit by Ariitor and the loop rule from testing advice by [m4lkxx](https://x.com/m4lkxx/status/2135324556688511312), read 2026-12-25. Paper collage and map notes come from kits by @Aygramm_ and Proxima, read and run 2026-12-24 and rewritten.
